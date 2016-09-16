@@ -1,2 +1,6 @@
 ## Entrega 1
-Entrevistas + cuestionarios + SRS
+
+* **Entrevista 1**   [Descargar]()
+* **Entrevista 2**   [Descargar]()
+* **Cuestionario**  [Descargar]()
+* **SRS**            [Descargar]()
