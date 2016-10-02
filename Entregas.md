@@ -8,3 +8,8 @@
 **Archivos editables en Google Drive**  [Enlace](https://drive.google.com/open?id=0B4K1E6otIOUzUG9YUDhhQmlWUUE) 
 
 ## Entrega 2
+
+* **Pila de productos:** En Pivotal Tracker
+* **diagrama de clases:**
+
+
