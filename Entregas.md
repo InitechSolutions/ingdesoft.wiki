@@ -10,6 +10,6 @@
 ## Entrega 2
 
 * **Pila de productos:** En Pivotal Tracker
-* **diagrama de clases:**
+* **Diagrama de clases:**
 
 
