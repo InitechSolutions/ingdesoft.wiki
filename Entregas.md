@@ -9,7 +9,7 @@
 
 ## Entrega 2
 
-* **Pila de productos:** En Pivotal Tracker
+* **Pila de productos:** En Pivotal Tracker [Link](https://www.pivotaltracker.com/n/projects/1874481)
 * **Diagrama de clases:**
 
 
