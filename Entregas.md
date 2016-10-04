@@ -10,6 +10,6 @@
 ## Entrega 2
 
 * **Pila de productos:** En Pivotal Tracker [Link](https://www.pivotaltracker.com/n/projects/1874481)
-* **Diagrama de clases:**
+* **Diagrama de clases:** En formato .png [Descargar](https://www.dropbox.com/s/h32546gyx910tlz/Diagrama%20de%20clases.png?dl=0)
 
 
