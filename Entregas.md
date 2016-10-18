@@ -14,6 +14,6 @@
 
 ## Entrega 3
 
-* **PGP**            [Descargar](https://www.dropbox.com/sh/hn2sdfqg2ksjei3/AADNNLCicAcBN--1zozBUgk7a?dl=0)
+* **PGP**            [Descargar](https://www.dropbox.com/s/ugd7jvaek5yvt0z/PGP.pdf?dl=0)
 
 **Archivo editable en Google Drive**  [Enlace]() 
