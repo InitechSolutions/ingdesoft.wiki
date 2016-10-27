@@ -17,3 +17,12 @@
 * **PGP**            [Descargar](https://www.dropbox.com/s/ugd7jvaek5yvt0z/PGP.pdf?dl=0)
 
 **Archivo editable en Google Drive**  [Enlace](https://drive.google.com/open?id=1elqrqiuks9jQNELRxPcXg4-kJMOMiz1vnT05pXO8nkg) 
+
+
+## Entrega 4
+
+* **Riesgos**   [Descargar]()
+* **Interfaz**   [Descargar]()
+
+**Archivos editables en Google Drive**  [Enlace]() 
+
