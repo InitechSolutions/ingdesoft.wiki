@@ -24,5 +24,5 @@
 * **Riesgos**   [Descargar]()
 * **Interfaz**   [Descargar]()
 
-**Archivos editables en Google Drive**  [Enlace]() 
+
 
