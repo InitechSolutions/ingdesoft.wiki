@@ -21,8 +21,8 @@
 
 ## Entrega 4
 
-* **Riesgos**   [Descargar]()
-* **Interfaz**   [Descargar]()
+* **Riesgos**   [Descargar](https://www.dropbox.com/s/e87t1x8imuncebk/Riesgos.pdf?dl=0)
+* **Interfaz**   [Descargar](https://www.dropbox.com/s/0qec75n2c5ntlt3/Interfaz.pdf?dl=0)
 
 
 
