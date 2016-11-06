@@ -24,5 +24,4 @@
 * **Riesgos**   [Descargar](https://www.dropbox.com/s/e87t1x8imuncebk/Riesgos.pdf?dl=0)
 * **Interfaz**   [Descargar](https://www.dropbox.com/s/0qec75n2c5ntlt3/Interfaz.pdf?dl=0)
 
-**Archivos editables en Google Drive**  [Enlace](**Archivos editables en Google Drive**  [Enlace](https://drive.google.com/open?id=0B4K1E6otIOUzUG9YUDhhQmlWUUE) ) 
-
+**Archivos editables en Google Drive**  [Enlace](https://drive.google.com/open?id=0B4K1E6otIOUzN1FMTzN3ejZmdDA)
