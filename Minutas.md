@@ -15,3 +15,6 @@ Se configuró la gema de rails "devise", a modo de implementar las historias rel
 
 **Martes 8 de noviembre:**
 <p>En el día de la fecha, se terminaron de ultimar detalles relativos a la migración de la base de datos, probando su funcionamiento. También, se terminó de corregir la funcionalidad de eliminar logro. Se agregó la funcionalidad de validar la edad del usuario, para que solo pueda registrarte en caso de ser mayor de 18 años.</p>
+
+**Miércoles 9 de noviembre:**
+<p> Durante esta reunión, se implementaron los modelos de favor, y se probó su funcionamiento.</p>
