@@ -18,3 +18,6 @@ Se configuró la gema de rails "devise", a modo de implementar las historias rel
 
 **Miércoles 9 de noviembre:**
 <p> Durante esta reunión, se implementaron los modelos de favor, y se probó su funcionamiento.</p>
+
+**Jueves 10 de noviembre**
+<p>En el día de la fecha, se corrigieron los errores relativos a las imágenes de usuario e imágenes de favores. Se agregó al seed el usuario administrador </p>
