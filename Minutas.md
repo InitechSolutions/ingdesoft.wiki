@@ -1,5 +1,5 @@
 # Minutas del proyecto
-
+## Sprint 1
 
 **Martes 1 de noviembre:**
 <p>La primera reunión se llevó a cabo a fines de definir qué historias de usuario iban a ser desarrolladas en primera instancia. Comenzamos según la prioridad que el cliente nos otorgó.
@@ -21,3 +21,5 @@ Se configuró la gema de rails "devise", a modo de implementar las historias rel
 
 **Jueves 10 de noviembre**
 <p>En el día de la fecha, se corrigieron los errores relativos a las imágenes de usuario e imágenes de favor. Se agregó al seed el usuario administrador. Se finalizaron las validaciones para editar y crear un logro. </p>
+
+## Sprint 2
