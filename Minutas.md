@@ -23,3 +23,5 @@ Se configuró la gema de rails "devise", a modo de implementar las historias rel
 <p>En el día de la fecha, se corrigieron los errores relativos a las imágenes de usuario e imágenes de favor. Se agregó al seed el usuario administrador. Se finalizaron las validaciones para editar y crear un logro. </p>
 
 ## Sprint 2
+**Jueves 17 de noviembre**
+
