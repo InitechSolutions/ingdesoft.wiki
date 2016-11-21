@@ -25,3 +25,5 @@ Se configuró la gema de rails "devise", a modo de implementar las historias rel
 ## Sprint 2
 **Jueves 17 de noviembre**
 
+
+**Lunes 21 de noviembre**
