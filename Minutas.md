@@ -23,6 +23,9 @@ Se configuró la gema de rails "devise", a modo de implementar las historias rel
 <p>En el día de la fecha, se corrigieron los errores relativos a las imágenes de usuario e imágenes de favor. Se agregó al seed el usuario administrador. Se finalizaron las validaciones para editar y crear un logro. </p>
 
 ## Sprint 2
+**Viernes 11 de noviembre**
+<p>En esta fecha se llevó a cabo la primera reunión del segundo Sprint con el objetivo de seleccionar cuáles historias de usuario iban a ser desarrolladas para la segunda Demo. Otra vez, comenzamos según la prioridad que el cliente nos otorgó y a través de la técnica Planning Poker definimos el puntaje para cada historia.</p>
+
 **Jueves 17 de noviembre**
 
 
