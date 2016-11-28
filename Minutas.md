@@ -24,12 +24,17 @@ Se configuró la gema de rails "devise", a modo de implementar las historias rel
 
 ## Sprint 2
 **Viernes 11 de noviembre**
-<p>En esta fecha se llevó a cabo la primera reunión del segundo Sprint con el objetivo de seleccionar cuáles historias de usuario iban a ser desarrolladas para la segunda Demo. Otra vez, comenzamos según la prioridad que el cliente nos otorgó y a través de la técnica Planning Poker definimos el puntaje para cada historia.</p>
+<p>En el día de la fecha se llevó a cabo la primera reunión del segundo Sprint con el objetivo de seleccionar cuáles historias de usuario iban a ser desarrolladas para la segunda Demo. Otra vez, comenzamos según la prioridad que el cliente nos otorgó y a través de la técnica Planning Poker definimos el puntaje para cada historia.</p>
 
 **Jueves 17 de noviembre**
 
 
-
-
-
 **Lunes 21 de noviembre**
+
+
+## Sprint 3
+**Viernes 25 de noviembre**
+<p>En el día de la fecha se llevó a cabo la primera reunión del tercer Sprint. Cuyo objetivo era asignar a cada historia de usuario restante un puntaje a través de la técnica Planning Poker. Otra vez, comenzamos según la prioridad que el cliente nos otorgó.</p>
+
+**Martes 29 de noviembre**
+<p>Durante esta reunión, se resolvió un problema al pedir un favor, también se creó una tabla de precios para la compra de puntos, la cual solo es visible y modificable por los adminitradores. Y, se agregó el precio de un punto al realizar un compra.</p>
