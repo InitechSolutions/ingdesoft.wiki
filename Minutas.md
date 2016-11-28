@@ -31,6 +31,8 @@ Se configuró la gema de rails "devise", a modo de implementar las historias rel
 
 **Lunes 21 de noviembre**
 
+**Jueves 24 de noviembre**
+<p>En esta última reunión del segundo Sprint, se resolvieron poblemas relativos a las validaciones de la compra de puntos y se implementó satisfactoriamente el reenvio de la contraseña en los casos en que el usuario haya solicitado una nueva. Además se tradujeron varios carteles de mensajes, de inglés a español.</p>
 
 ## Sprint 3
 **Viernes 25 de noviembre**
